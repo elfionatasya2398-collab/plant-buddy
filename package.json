@@ -1,0 +1,26 @@
+{
+  "name": "plant-buddy",
+  "version": "1.0.0",
+  "description": "A Plant Buddy desktop app built with Electron.",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elfionatasya2398-collab/plant-buddy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/elfionatasya2398-collab/plant-buddy/issues"
+  },
+  "homepage": "https://github.com/elfionatasya2398-collab/plant-buddy#readme",
+  "devDependencies": {
+    "electron": "^45.3.1",
+    "electron-reload": "^2.0.0-alpha.1"
+  }
+}
