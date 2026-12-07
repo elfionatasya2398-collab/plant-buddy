@@ -16,7 +16,9 @@ function createWindow() {
         }
     });
 
-    win.loadFile('index.html');
+    window.loadFile("index.html");
+    window.webContents.openDevTools();
+
 };
 
 app.whenReady().then(createWindow);

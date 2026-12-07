@@ -9,13 +9,35 @@
   <link rel=""preconnect" href="htpps://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.google.com/share?selection.family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet" /> 
   <!-- Style -->
-<link rel ="stylesheet" href="style.css" />
+<link rel ="stylesheet" href="./style.css" />
 </head>
 <body>
   <!-- Your code goes here! -->
    <!-- App's content -->
 	<div class="app" style="-webkit-app-region: drag;">
-
+    <!-- Title bar -->
+    <div class="title-bar">
+      <!-- Plant's name -->
+      <h1 id="plants-name">Spiky</h1>
+      <div class="title-bar-btns">
+        <!-- Minimize button -->
+        <button class="title-bar-btn" id="minimize">
+          <img
+            id="minimize-btn"
+            alt="Minimize"
+            src="assets/title-bar-btns/minimize-btn.png"
+          />
+        </button>
+        <!-- Close button -->
+        <button class="title-bar-btn" id="close">
+          <img
+            id="close-btn"
+            alt="Close"
+            src="assets/title-bar-btns/close-btn.png"
+          />
+        </button>
+      </div>
+    </div>
 	</div>
    <!-- Script -->
    <script src="script.js"></script>
